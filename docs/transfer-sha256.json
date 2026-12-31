@@ -1,0 +1,27 @@
+{
+  "central_commit": "538034e82b3e8ef486140c2fd46c5cf7c486e347",
+  "staged_recipe_metadata_sha256": "39047b187cdb7a3ebb0e841a69fbc720ffdb9935346037dae9e880cf422d9bfe",
+  "recipe_payload_sha256": {
+    "Dockerfile": "cc3052d5ff474f8d844778ba765fa3b4c793feae1a408f64aacd0b7e08ccf8d0",
+    "docs/licenses/packaging-LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "docs/licenses/packaging-LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+    "docs/licenses/runtime-LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+    "docs/licenses/runtime-LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+    "docs/package-provenance.tsv": "73c27dbf769d17dced706a75ba15f3b1b7b067cdcf1287045ca776f50b55e710",
+    "tests/smoke.sh": "3ac6d63067abea3c091eb67b23ad777ad13597d6a2f4a72de2d0d46541723100"
+  },
+  "copied_payload_sha256": {
+    "Dockerfile": "cc3052d5ff474f8d844778ba765fa3b4c793feae1a408f64aacd0b7e08ccf8d0",
+    "docs/licenses/packaging-LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "docs/licenses/packaging-LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+    "docs/licenses/runtime-LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+    "docs/licenses/runtime-LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+    "docs/package-provenance.tsv": "73c27dbf769d17dced706a75ba15f3b1b7b067cdcf1287045ca776f50b55e710",
+    "tests/smoke.sh": "3ac6d63067abea3c091eb67b23ad777ad13597d6a2f4a72de2d0d46541723100"
+  },
+  "normalized": [
+    "recipe.json CRLF to LF; all catalogued recipe payload bytes unchanged"
+  ],
+  "copied_recipe_metadata_sha256": "1c150a88648a3cc78bcabf377ad1bd5710075120358fd948f025e2f434150076",
+  "publishable": false
+}

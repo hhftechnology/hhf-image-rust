@@ -1,0 +1,57 @@
+{
+  "slug": "rust",
+  "variant": "default",
+  "target": "",
+  "source_image": "docker.io/library/rust:1-slim-trixie@sha256:80ef3a39857119e38e07dec5b547e64e0834a0454a94786fd3b4addf82d18f97",
+  "source_index_digest": "sha256:80ef3a39857119e38e07dec5b547e64e0834a0454a94786fd3b4addf82d18f97",
+  "source_amd64_manifest": "sha256:5766cab9a1e65b8749b2b5df663ded4c67827990eb0e0a6130e8a11e8d9302bc",
+  "source_revision": "79d8ef656bee86cedacc426b8095dfe05b0e3696",
+  "source_url": "https://github.com/rust-lang/docker-rust",
+  "upstream_version": "1.101.0",
+  "license": "Official package recipe Apache/MIT; compiler dual MIT/Apache with third-party notices.",
+  "release_status": "HOLD: bundled compiler license/notices and Debian corresponding-source obligations; Rust trademark policy.",
+  "platforms_defined": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "platforms_tested": [
+    "linux/amd64"
+  ],
+  "test": "tests/smoke.sh",
+  "image_tag": "hhf-factory-batch3/rust:local-20261231",
+  "status": "LOCAL_SMOKE_PASS",
+  "source_arm64_manifest": "sha256:37c50902028a22ddc28bc5ca0a69e50b32a91313525fc7f4231b5986544de4c4",
+  "source_artifact_type": "official OCI index (base-derived, no full distribution source rebuild)",
+  "source_archive_sha256": null,
+  "dependencies": [],
+  "recipe_implementation_license": "HHF independently authored recipe; owner-selected publication license pending",
+  "publication_approved": false,
+  "release_gates": [
+    "Native ARM64 absent",
+    "Exact digest security scan+SBOM+attestation absent",
+    "Complete source redistribution obligations and required notices/copyright unverified",
+    "Public and private registry collision/permissions final check absent",
+    "Owner publication approval absent"
+  ],
+  "policy_sources": [
+    "https://rustfoundation.org/policy/rust-trademark-policy/"
+  ],
+  "runtime_source_url": "https://github.com/rust-lang/rust",
+  "runtime_source_revision": "4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25",
+  "tested_image_id": "sha256:4020dc3cd776a54b6debd6f2fec80a04607bc9b23a6e3f81c4b4627ddb6ee2bd",
+  "tested_image_architecture": "amd64",
+  "tested_image_user": "1000:1000",
+  "tested_image_size_bytes": 329628023,
+  "native_build_exit": 0,
+  "native_smoke_exit": 0,
+  "evidence": "final-smoke.log",
+  "files_sha256": {
+    "Dockerfile": "cc3052d5ff474f8d844778ba765fa3b4c793feae1a408f64aacd0b7e08ccf8d0",
+    "docs/licenses/packaging-LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "docs/licenses/packaging-LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+    "docs/licenses/runtime-LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+    "docs/licenses/runtime-LICENSE-MIT": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1",
+    "docs/package-provenance.tsv": "73c27dbf769d17dced706a75ba15f3b1b7b067cdcf1287045ca776f50b55e710",
+    "tests/smoke.sh": "3ac6d63067abea3c091eb67b23ad777ad13597d6a2f4a72de2d0d46541723100"
+  }
+}
