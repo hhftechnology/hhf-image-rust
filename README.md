@@ -8,13 +8,13 @@ Rootless Rust toolchain derived from the official slim Debian\-based OCI artifac
 **Source recipe only. No published HHF image is claimed by this documentation.**
 
 Test results below apply only to the reviewed recipe commit, not to a later build or release.
-Reviewed recipe: [`9c122ffb43df19c3d11657b7c9d6f8feb8027291`](https://github.com/hhftechnology/hhf-image-rust/tree/9c122ffb43df19c3d11657b7c9d6f8feb8027291).
+Reviewed recipe: [`01ecb917e4056606cb456ab92b0a1b6c6ef0f6a1`](https://github.com/hhftechnology/hhf-image-rust/tree/01ecb917e4056606cb456ab92b0a1b6c6ef0f6a1).
 
 ## Provenance and license
 
-- Official source: <https://github.com/rust-lang/rust>
+- Upstream source repository: <https://github.com/rust-lang/rust>
 - Source revision: `4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25`
-- Source digest: `sha256:80ef3a39857119e38e07dec5b547e64e0834a0454a94786fd3b4addf82d18f97`
+- Base image OCI digest: `sha256:80ef3a39857119e38e07dec5b547e64e0834a0454a94786fd3b4addf82d18f97`
 - Build foundation: official\-base\-derived
 - License and redistribution: HHF independently authored recipe; publication license selection pending\. Official package recipe Apache/MIT; compiler dual MIT/Apache with third\-party notices\. Complete compiler/stdlib and Debian package/corresponding\-source notices and naming review; Debian\-derived runtime CVEs must be independently checked\.
 - Retain all applicable copyright, license and notice files. Public recipe source does not itself authorize binary redistribution.
@@ -27,19 +27,27 @@ Reviewed recipe: [`9c122ffb43df19c3d11657b7c9d6f8feb8027291`](https://github.com
 
 ## Local build and test
 
-Use a native machine matching the selected platform and check out the exact reviewed recipe commit above. These commands build/test a local candidate; they do not publish it.
+Use a native machine matching the selected platform. Keep this documentation checkout (including any generated Compose file) and create a separate worktree at the exact reviewed recipe commit. These commands build/test a local candidate; they do not publish it.
+
+```sh
+git worktree add --detach ../hhf-image-rust-reviewed 01ecb917e4056606cb456ab92b0a1b6c6ef0f6a1
+```
 
 **default:**
 
 ```sh
-docker build -f Dockerfile -t hhf-local/rust:candidate .
-sh tests/smoke.sh hhf-local/rust:candidate
+(
+  cd ../hhf-image-rust-reviewed
+  docker build -f Dockerfile -t hhf-local/rust:candidate .
+  sh tests/smoke.sh hhf-local/rust:candidate
+)
 ```
 
 ## Verification evidence
 
-- **PASS** — Staged native AMD64 runtime smoke: Exact staged Dockerfile and smoke script passed locally on Linux AMD64: compiler 1\.101\.0 and exact compiler commit, offline Cargo lock/build and binary execution, UID:GID 1000:1000, read\-only root rejection and writable /tmp\. Hosted acceptance pending\.
-- **PENDING** — Hosted native runtime and exact\-image security scan: No current hosted receipt yet; image publication remains held on licensing, native proof, strict scans, signing and registry gates\.
+- **PASS** — [Hosted exact native runtime smoke](https://github.com/hhftechnology/hhf-image-rust/actions/runs/52935357599): Exact recipe 01ecb917e4056606cb456ab92b0a1b6c6ef0f6a1, 31 December 2026; Both native compile and execute an offline Cargo fixture using exact Rust 1\.101\.0/compiler source revision; rootless identity, read\-only root, writable temporary directory\.
+- **HOLD** — [Exact\-image security gate](https://github.com/hhftechnology/hhf-image-rust/actions/runs/52935357599): Exact recipe 01ecb917e4056606cb456ab92b0a1b6c6ef0f6a1, 31 December 2026; Both runtime passes; scanner evidence refused nonempty ignoredMatches \(1,034 each\)\. Independent raw exact artifacts show 101 High/2 Critical AMD64 and 99 High/2 Critical ARM64, 25 unique High/Critical CVEs, no reported Debian Trixie fixed versions\. Critical Perl CVE\-2026\-151128/\-151129 confirmed by Debian tracker\. No ignore waiver\.
+- **HOLD** — Source and release gate: No source archive checksum or independent source build is asserted; base OCI digest and exact source revision are provenance references\. Corresponding source, recipe licensing, notices and all publication gates remain unverified\.
 
 ## Runtime interface
 
